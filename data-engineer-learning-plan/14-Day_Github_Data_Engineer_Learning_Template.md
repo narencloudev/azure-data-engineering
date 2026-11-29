@@ -668,3 +668,57 @@ Copy this prompt at the start of each study session:
 > Start Day [number] of my 14-day Data Engineer plan. Teach one connected topic at a time using a real-world retail example. Explain what it is, why it is needed, where it fits in the architecture, and how it works. Show code or portal steps, then give me a hands-on task and interview questions. Check my answers, correct my mistakes, and do not move to the next topic until I can explain the current one. Keep Azure costs minimal and use Databricks Free Edition for Spark practice.
 
 **The rule for these 14 days:** One roadmap. One connected example. Daily hands-on work. Daily recall. Honest progress tracking.
+
+
+
+--------------------------------------------------------------------------------------------------------------
+
+
+
+Yes — **the 14-day roadmap is enough to build a strong foundation**, but it is not enough by itself to become a job-ready Azure Data Engineer.
+
+I recommend keeping it as your first learning phase and then following a second phase focused on practical projects and interview preparation.
+
+## **What you will cover**
+
+| Skill area       | Coverage                                         |
+| ---------------- | ------------------------------------------------ |
+| SQL              | Fundamentals, joins, CTEs, window functions      |
+| Python           | Core concepts for data engineering               |
+| PySpark          | DataFrames, transformations, joins, optimization |
+| Databricks       | Spark architecture, Delta Lake, Medallion        |
+| ADF              | Pipelines, Lookup, ForEach, incremental loading  |
+| Data Engineering | ETL/ELT, architecture, data modelling            |
+| Data Warehouse   | Fact/dimension tables, SCD                       |
+| CI/CD            | Git, deployment, Dev/Test/Prod                   |
+| Real projects    | End-to-end implementation                        |
+
+## **What comes after 14 days?**
+
+These are important topics to add in Phase 2:
+
+1. Advanced SQL interview problems.
+2. Advanced PySpark and performance tuning.
+3. Delta Lake and incremental processing in depth.
+4. Real-world ADF pipeline scenarios.
+5. Data warehouse design and SCD Type 1/Type 2.
+6. Data quality, logging, monitoring and error handling.
+7. Azure security, Key Vault and managed identity.
+8. CI/CD implementation with GitHub.
+9. End-to-end project development.
+10. Data Engineer interview preparation.
+
+## **My recommendation**
+
+Recommended learning approach
+
+- **Phase 1 — 14 days:** Understand all important concepts.
+- **Phase 2 — 30 days:** Deepen skills through hands-on exercises.
+- **Phase 3 — 30 days:** Build two end-to-end portfolio projects.
+- **Phase 4 — 15 days:** Interview preparation and revision.
+
+You don't need to learn everything in one day. We will use one retail business example to connect SQL, PySpark, Databricks, ADF, data modelling and CI/CD.
+
+**One important rule:** Don't just complete checkboxes. You should be able to explain the concept, write the code and solve a practical problem independently.
+
+My suggestion is to treat the 14-day plan as your foundation, not your entire Data Engineer preparation.
