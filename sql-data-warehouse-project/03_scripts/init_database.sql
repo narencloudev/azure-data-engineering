@@ -40,3 +40,30 @@ GO
 
 CREATE SCHEMA gold;
 GO
+
+
+SELECT
+    name,
+    state_desc,
+    create_date
+FROM sys.databases
+WHERE name = 'DataWarehouse';
+
+SELECT name
+FROM sys.databases
+WHERE database_id > 4;
+
+USE DataWarehouse;
+
+SELECT
+    name AS SchemaName
+FROM sys.schemas
+WHERE name IN ('bronze', 'silver', 'gold');
+
+USE DataWarehouse;
+GO
+
+SELECT
+    name AS SchemaName
+FROM sys.schemas
+WHERE name IN ('bronze', 'silver', 'gold');
