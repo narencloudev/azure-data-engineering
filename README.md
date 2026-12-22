@@ -1,56 +1,80 @@
-# Azure Data Engineering Practice
+# Azure Data Engineering | Technical Portfolio
 
-A structured learning repository for my hands-on practice in SQL, Python, PySpark, Azure Data Factory, Azure services, Databricks, and Data Engineering interview preparation.
+A centralized repository of data engineering implementations, technical references, SQL development, distributed data processing, Azure services, Databricks engineering, and end-to-end data engineering projects.
 
-## Learning areas
+This repository brings together practical implementations, reusable code, technical documentation, architecture concepts, and engineering problem-solving across the modern data engineering ecosystem.
 
-- **SQL Server:** fundamentals, joins, functions, window functions, and business queries.
-- **Python:** programming fundamentals and practical exercises.
-- **PySpark:** DataFrames, transformations, aggregations, and exercises.
-- **Azure Data Factory:** concepts, activities, and pipeline exercises.
-- **Notes:** Azure, Databricks, and interview preparation.
+## Technical Domains
 
-## Repository structure
+| Domain | Scope |
+|---|---|
+| **SQL Server (T-SQL)** | Query development, joins, CTEs, subqueries, window functions, transactions, stored procedures, and query optimization. |
+| **Python** | Programming concepts, data manipulation, reusable functions, and automation. |
+| **PySpark** | DataFrame operations, transformations, aggregations, joins, partitioning, and distributed processing. |
+| **Azure Data Factory** | Pipeline development, data ingestion, orchestration, incremental loading, monitoring, and integration. |
+| **Azure Cloud** | Azure data services, storage, security, identity, and cloud architecture. |
+| **Azure Databricks** | Apache Spark, Delta Lake, Unity Catalog, Lakehouse architecture, SQL, and data processing. |
+| **Data Engineering Fundamentals** | Data modeling, ETL/ELT, batch processing, incremental ingestion, data quality, and pipeline design. |
+| **Engineering & DevOps** | Git, GitHub, version control, CI/CD concepts, deployment practices, and technical documentation. |
+
+## Repository Architecture
 
 ```text
-sql/                    SQL concepts and query practice
-python/                 Python fundamentals and exercises
-pyspark/                PySpark DataFrame practice
-azure-data-factory/     ADF concepts, activities, and exercises
-notes/                  Technical notes and interview preparation
+azure-data-engineering/
+│
+├── sql/                         # SQL Server development and query reference
+├── python/                      # Python implementations and examples
+├── pyspark/                     # PySpark and distributed processing
+├── azure-data-factory/          # ADF pipelines and orchestration
+├── databrics/                   # Databricks and Delta Lake
+├── data-engineer-fundamentals/  # Core engineering concepts
+├── data-engineer-learning-plan/ # Technical reference material
+├── ultimate-de-cheatsheet/      # Consolidated engineering reference
+├── devops_dataengineer/         # DevOps and engineering resources
+├── files/                       # Sample datasets and supporting files
+├── notes/                       # Technical documentation and references
+├── Chat-GPT/                    # Technical discussions and supporting notes
+│
+├── Uber_Data_Engineer_Project/  # End-to-end data engineering project
+├── projects/                    # Project implementations
+│
+└── README.md
 ```
 
-## How to use this repository
+## Engineering Approach
 
-1. Create a separate file for each topic.
-2. Include a short explanation and runnable example.
-3. Add sample input or expected output when useful.
-4. Record exercises and their solutions separately from concept notes.
-5. Never commit passwords, connection strings, access keys, tokens, or other secrets.
+The repository follows practical data engineering principles:
 
-This repository is for learning and practice. Larger end-to-end portfolio projects are maintained separately.
+- **Data Ingestion:** Working with structured and semi-structured data from multiple sources.
+- **Data Transformation:** Applying SQL and PySpark transformations to prepare reliable datasets.
+- **Data Architecture:** Understanding data lakes, Lakehouse architecture, and medallion design.
+- **Data Modeling:** Designing schemas, relationships, fact tables, and dimension tables.
+- **Incremental Processing:** Implementing watermark-based ingestion, CDC concepts, and incremental loading.
+- **Data Reliability:** Handling duplicates, schema evolution, late-arriving records, and data quality.
+- **Performance Optimization:** Understanding partitioning, file optimization, query execution, and distributed processing.
+- **Orchestration & Monitoring:** Designing pipeline dependencies, execution workflows, and operational monitoring.
+- **Version Control:** Maintaining code, documentation, and project changes through Git and GitHub.
 
+## Project Work
 
-# Azure Data Engineering Learning Pack
+Dedicated project directories contain practical implementations covering business scenarios, data sources, ingestion strategies, transformations, data modeling, and analytical data preparation.
 
-This repository section is a structured theory and practice reference for **SQL Server (T-SQL)** and **Azure Data Factory (ADF)**.
+Each project is maintained separately with its own architecture, implementation, supporting datasets, and technical documentation.
 
-## Folder guide
-- `sql/`: SQL concepts from fundamentals through query development, analytics, transactions, and performance.
-- `azure-data-factory/`: ADF architecture, authoring components, orchestration, incremental ingestion, monitoring, security, and CI/CD.
+## Repository Standards
 
-## How to study
-1. Read one topic Markdown file at a time.
-2. Run the SQL examples in your own SQL Server practice database where applicable.
-3. For ADF, map each concept to the ADF Studio interface and use small test datasets.
-4. Complete the practice questions at the end of each topic.
-5. Add your own notes and screenshots only when they help explain what you learned.
+- Maintain topic-oriented and reusable code.
+- Include meaningful comments and technical explanations.
+- Keep implementation examples and reference documentation organized.
+- Use version control to track changes.
+- Maintain clear project structures and naming conventions.
+- Exclude credentials, connection strings, access keys, tokens, and confidential data.
+- Prefer practical examples that demonstrate engineering concepts and problem-solving.
 
-## Important
-- SQL examples target Microsoft SQL Server unless noted.
-- `DATETRUNC` requires SQL Server 2022 or a compatible Azure SQL offering.
-- Azure features, pricing, free allowances, and portal screens can change. Verify current service documentation and pricing before deploying resources.
-- Never commit passwords, connection strings, access keys, tokens, or real personal/health data to GitHub.
+## Technology Stack
 
-## Suggested learning order
-Start with SQL files `01`–`08`, then `09`–`15`, then `16`–`22`. For ADF, follow the numbered files from `01` to `17`.
+**Microsoft Azure | Azure Data Factory | Azure Databricks | Apache Spark | PySpark | Delta Lake | SQL Server | Python | Git | GitHub**
+
+---
+
+**Purpose:** A continuously maintained technical portfolio and engineering reference documenting implementations, solutions, and technical knowledge across Azure Data Engineering.
