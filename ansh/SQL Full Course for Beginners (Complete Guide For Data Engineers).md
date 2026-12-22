@@ -55,7 +55,7 @@ FROM customers;
 - The Workbench is not the database itself; it connects to a database server.
 - The transcript uses MySQL and MySQL Workbench as its learning environment.&#x20;
 
-  Pasted text(20261221-164626).txt
+   (20261221-164626).txt
 
 
 
@@ -246,7 +246,7 @@ CREATE TABLE orders (
 
 The transcript introduces these constraints as data-quality rules and demonstrates table creation and insertion.&#x20;
 
-Pasted text(20261221-164626).txt
+ (20261221-164626).txt
 
 
 
@@ -319,7 +319,7 @@ DELETE FROM customers;
 - `DELETE` is useful when removing records according to business rules.
 - In production pipelines, always understand the `WHERE` condition before running an update or delete.&#x20;
 
-  Pasted text(20261221-164626).txt
+   (20261221-164626).txt
 
 
 
@@ -604,9 +604,9 @@ FROM customers_2026;
 
 The transcript explains inner, left, right and full-join behavior, table aliases and the MySQL full-join workaround.&#x20;
 
-Pasted text(20261221-164626).txt
+ (20261221-164626).txt
 
-Pasted text(20261221-164626).txt
+ (20261221-164626).txt
 
 
 
@@ -1010,9 +1010,9 @@ FROM daily_sales;
 
 The transcript explains window calculations, ranking functions and partition-based ranking.&#x20;
 
-Pasted text(20261221-164626).txt
+ (20261221-164626).txt
 
-Pasted text(20261221-164626).txt
+ (20261221-164626).txt
 
 
 
@@ -1150,9 +1150,9 @@ FROM high_value_customers;
 
 The transcript explicitly treats CTEs as an alternative to subqueries for organizing query logic.&#x20;
 
-Pasted text(20261221-164626).txt
+ 
 
-Pasted text(20261221-164626).txt
+ 
 
 
 
@@ -1207,7 +1207,7 @@ DROP VIEW customer_sales_view;
 
 The transcript describes views as reusable stored queries and explains that the query can include more complex logic such as CTEs and subqueries.&#x20;
 
-Pasted text(20261221-164626).txt
+ 
 
 
 
@@ -1293,9 +1293,9 @@ DROP PROCEDURE add_customer;
 
 The transcript explains procedure parameters, the `CALL` statement and the importance of platform-specific syntax.&#x20;
 
-Pasted text(20261221-164626).txt
+ 
 
-Pasted text(20261221-164626).txt
+ 
 
 
 
@@ -1364,7 +1364,7 @@ SELECT calculate_square(5) AS result;
 
 The transcript distinguishes custom transformation functions from stored procedures and explains that a function returns a value.&#x20;
 
-Pasted text(20261221-164626).txt
+ 
 
 
 
@@ -1515,7 +1515,7 @@ WHERE total_spent > (
 
 The transcript's real-time scenario section uses the fifth most expensive product as an example and connects window functions, subqueries and CTEs to business requirements.&#x20;
 
-Pasted text(20261221-164626).txt
+ 
 
 
 
