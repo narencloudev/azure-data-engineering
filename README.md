@@ -1,112 +1,123 @@
 # My Revision
 
-**Purpose:** Strengthening what I already know, not jumping into random new topics.
+| Field | Details |
+| --- | --- |
+| **Purpose** | Strengthen what I already know. Do not jump into random new topics |
+| **Rule** | First learn. Only after learning, store. Never store before learning |
+| **Remember** | Topics I struggle to explain are the signals that I need revision |
+| **Philosophy** | Learn -> Understand -> Practise -> Explain -> Store -> Revise |
 
-**Rule:** First learn. Only after learning, store. Never store before learning.
-
-**Remember:** Topics I struggle to explain are the signals that I need revision.
-
----
-
-## 1. Learning Template
-
-# Title
-
-Type: Project / Practice / Revision  
-Source: YouTube / Medium / ChatGPT / Documentation  
-Author: Channel name / Author name  
-Learned: YYYY-MM-DD  
-Status: Learned / Completed / Revisiting
-
-## Source
-- Video title - link
-- Article title - link
-
-## In My Own Words
-Write what this is and why we use it in 2-3 lines, in your own words.
-
-## Beginning to End
-1. What happens first?
-2. What do we do in the middle?
-3. What output do we get at the end?
-
-## Topics Covered
-- Topic 1
-- Topic 2
-- Topic 3
-
-## Example
-A small example you built, or the code file name.
+> *The goal is not to collect notes. The goal is to become confident in explaining and implementing what I learn.*
 
 ---
 
-## 2. Repo Structure
+## Repo Structure
 
-Create a folder only when I learn that technology.
-
-Do not create empty folders.
+Create a folder only when I learn that technology. No empty folders.
 
 ```text
 my-revision/
-│
-├── README.md
-│
-├── databricks/
-│   └── declarative-pipeline.md
-│
-├── sql/
-│   └── joins.md
-│
-├── pyspark/
-│   └── filter-select.md
-│
-└── projects/
-    └── customer-pipeline-project/
-        └── README.md
+    README.md
+    data-modeling/
+        data-modeling-story-revision--own.md
+    databricks/
+        declarative-pipeline--own.md
+    sql/
+        joins--own.md
+    pyspark/
+        filter-select--own.md
+    projects/
+        customer-pipeline-project/
+            README.md
 ```
 
 ---
 
-## 3. Naming Convention
+## Index
 
-**File name = Topic only**
+Only learned topics are listed here. No coming soon topics.
 
-Inside the file = Source + Author + Date.
+### Data Modeling
 
-### Correct
-- databricks/declarative-pipeline.md
-- sql/window-functions.md
-- pyspark/filter-select.md
-
-### Wrong
-- declarative-pipeline-youtube-databricks.md
-- sql-joins-medium-author-name-notes.md
-
-### Naming Rules
-1. Small letters only.
-2. Separate words using hyphen `-`.
-3. No spaces.
-4. No source name in file name.
-5. No author name in file name.
-6. One topic = One file.
-
-### Examples
-- declarative-pipeline.md
-- delta-lake.md
-- auto-cdc.md
-- joins.md
-- group-by.md
+| Topic | File | Status | Revision Count |
+| --- | --- | --- | --- |
+| Story-Based Revision | [data-modeling-story-revision--own.md](data-modeling/data-modeling-story-revision--own.md) | Revisiting | 1 |
 
 ---
 
-## 4. Topic File Template
+## Naming Convention
 
+**File name = Topic + Author.** Source and date go inside the file.
+
+1. Small letters only
+2. Separate words with hyphen `-`
+3. Separate topic and author with double hyphen `--`
+4. No spaces, no source name
+5. One topic = One file
+
+Correct:
+- `data-modeling/data-modeling-story-revision--own.md`
+- `databricks/declarative-pipeline--own.md`
+- `sql/window-functions--own.md`
+- `pyspark/filter-select--own.md`
+
+Wrong:
+- `declarative-pipeline-youtube.md`
+- `sql-joins-medium-notes.md`
+- `Filter Select Notes.md`
+
+---
+
+## Databricks Naming Convention
+
+One schema per project. Layer goes in the table name as a prefix, so tables sort and group by layer.
+
+```text
+learning_dev                  <- Catalog
+    source                    <- Raw files, one Volume per project
+    audit                     <- Pipeline run history
+    reference                 <- Lookup tables
+    sandbox                   <- Practice
+    declarative               <- Project schema
+        bronze_customers_raw
+        silver_customers
+        gold_dim_customers
+        gold_fact_orders
+```
+
+1. Table prefix: `bronze_`, `silver_`, `gold_dim_`, `gold_fact_`
+2. `dim` and `fact` only in Gold
+3. Shared schemas separate by naming inside, example `source.declarative` Volume
+4. Separate Bronze, Silver, Gold schemas only when a project needs different permissions
+
+---
+
+## Revision Article Format
+
+Rich markdown article, not plain text. Full explanation, no shortcuts. Sections can change based on content.
+
+1. **Metadata card:** source, author, status, link, tags, level, last revised, revision count
+2. **Story quote:** topic introduction in italic blockquote
+3. **Architecture / flow:** if the content has one
+4. **Concepts:** full explanation with tables, code blocks and warnings
+5. **Example data:** sample rows if possible
+6. **Interview recall:** questions in collapsible details
+7. **5-Minute Revision:** quick recall points
+8. **My Mistakes and Doubts:** personal checklist
+
+---
+
+## Topic File Template
+
+```markdown
 # Topic Name
 
-Source: YouTube / Medium / ChatGPT / Documentation  
-Author: Author Name  
-Learned: YYYY-MM-DD  
-Status: Learned / Completed / Revisiting
+| Field | Details |
+| --- | --- |
+| **Source** | YouTube / Medium / ChatGPT / Documentation |
+| **Author** | Author Name |
+| **Learned** | YYYY-MM-DD |
+| **Status** | Learned / Completed / Revisiting |
 
 ## What
 Explain the concept in 2 lines, in my own words.
@@ -120,28 +131,24 @@ Explain the concept in 2 lines, in my own words.
 One small code example only.
 
 ## Interview Answer
-2 lines explaining how I would answer in an interview.
+2 lines, how I would answer in an interview.
+```
 
 ---
 
-## 5. Project Naming Convention
+## Project Template
 
-```text
-projects/project-name/README.md
-```
+Path: `projects/project-name/README.md`
 
-### Correct
-- projects/customer-pipeline-project/README.md
-- projects/sales-etl-project/README.md
-
-### Project README Template
-
+```markdown
 # Project Name
 
-Source: YouTube / Medium / ChatGPT / Documentation  
-Author: Author Name  
-Learned: YYYY-MM-DD  
-Technology: SQL, PySpark, Databricks
+| Field | Details |
+| --- | --- |
+| **Source** | YouTube / Medium / ChatGPT / Documentation |
+| **Author** | Author Name |
+| **Learned** | YYYY-MM-DD |
+| **Technology** | SQL, PySpark, Databricks |
 
 ## What I Built
 Explain what I built in 2-3 lines.
@@ -152,28 +159,22 @@ Explain what I built in 2-3 lines.
 - Point 3
 
 ## How It Works
-Bronze → Silver → Gold
+Bronze -> Silver -> Gold
 
 ## Code / Link
 My code link or a small code example.
+```
 
 ---
 
-## 6. My Rules
+## My Rules
 
-1. Learn first, store later.
-2. One topic, one small file.
-3. No copy-paste big notes.
-4. No links collection.
-5. No empty folders.
-6. If I cannot explain in my own words, I have not learned it yet. Do not store it.
-7. Revise difficult topics before jumping into new topics.
-8. Keep notes short, practical and interview-focused.
-
----
-
-**My Learning Philosophy**
-
-Learn → Understand → Practise → Explain → Store → Revise
-
-The goal is not to collect notes. The goal is to become confident in explaining and implementing what I learn.
+1. Learn first, store later
+2. One topic, one file
+3. No copy-paste big notes, no links collection
+4. No empty folders
+5. If I cannot explain it in my own words, I have not learned it yet. Do not store it
+6. Revise difficult topics before jumping into new topics
+7. Keep notes practical and interview-focused
+8. Files in English, rich markdown format
+9. Chat in Roman Telugu, files in English

@@ -14,9 +14,10 @@
 #   audit                       <- Schema: Pipeline run history
 #   reference                   <- Schema: Lookup tables
 #   sandbox                     <- Schema: Practice and experiments
-#   declarative_bronze          <- Schema: Raw tables
-#   declarative_silver          <- Schema: Cleaned tables
-#   declarative_gold            <- Schema: Aggregated tables
+#   declarative                 <- Schema: Project tables
+#     bronze_customers_raw      <- Table: Raw data
+#     silver_customers          <- Table: Cleaned data
+#     gold_dim_customers        <- Table: Aggregated data
 # ============================================================
 
 from pyspark.sql import SparkSession
@@ -34,17 +35,19 @@ if "prod" in catalog:
 # Catalog
 spark.sql(f"CREATE CATALOG IF NOT EXISTS {catalog}")
 
-# Common schemas shared by all projects
+# Common schemas shared by all projects.
+# Separation inside is by naming: source.declarative volume,
+# audit table project_name column, sandbox table name prefix.
 common_schemas = ["source", "audit", "reference", "sandbox"]
 for schema in common_schemas:
     spark.sql(f"CREATE SCHEMA IF NOT EXISTS {catalog}.{schema}")
 
-# Project structure: Medallion schemas, volume, and folders
+# Project structure: One schema, one volume, standard folders.
+# Layer goes in the table name, not the schema name.
 for project in projects:
 
-    # Medallion layers
-    for layer in ["bronze", "silver", "gold"]:
-        spark.sql(f"CREATE SCHEMA IF NOT EXISTS {catalog}.{project}_{layer}")
+    # Project schema
+    spark.sql(f"CREATE SCHEMA IF NOT EXISTS {catalog}.{project}")
 
     # Volume for raw files
     spark.sql(f"CREATE VOLUME IF NOT EXISTS {catalog}.source.{project}")
@@ -56,3 +59,9 @@ for project in projects:
 
 print(f"Setup complete: {catalog}")
 print(f"Projects: {projects}")
+
+# One-time cleanup: Remove old Option 1 schemas.
+for layer in ["bronze", "silver", "gold"]:
+    spark.sql(f"DROP SCHEMA IF EXISTS {catalog}.declarative_{layer} CASCADE")
+
+print("Old schemas removed")
