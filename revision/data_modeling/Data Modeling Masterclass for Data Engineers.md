@@ -1,5 +1,9 @@
 Below are the **Data Modeling Masterclass – Category-wise Revision Points**, in the same style as your previous revision notes. Each bullet has 2–3 sentences, so you can copy and paste directly into Notion or a `.md` file.
 
+
+
+
+
 # **Data Modeling Masterclass – Category-wise Revision Notes**
 
 ## **1. Data Modeling Fundamentals**

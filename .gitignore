@@ -6,3 +6,4 @@
 __pycache__/
 # Databricks pipeline assets
 projects/uber_project/uber_rides_injestion1.dbpipeline.json
+practice/uber_project/uber_rides_injestion1.dbpipeline.json
