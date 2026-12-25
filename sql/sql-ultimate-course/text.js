@@ -1,3 +1,0 @@
-function calculateTotal(price, quantity) {
-    
-}
